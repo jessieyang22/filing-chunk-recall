@@ -1,0 +1,81 @@
+{
+ "n_filings": 44,
+ "n_facts": 457,
+ "n_questions": 914,
+ "dropped": {
+  "no_xbrl_fact": 65,
+  "unsafe_format": 17,
+  "not_in_any_filing": 1
+ },
+ "headline_config": "512-word chunks, ticker filter",
+ "file_recall_at_3_user": 100.0,
+ "file_recall_at_3_label": 100.0,
+ "chunk_hit_at_3_user": 20.3,
+ "chunk_hit_at_3_label": 48.6,
+ "chunk_hit_at_10_user": 34.1,
+ "chunk_hit_at_10_label": 74.0,
+ "file_recall_at_1_user_nofilter": 63.7,
+ "file_recall_at_1_user_filter": 79.9,
+ "by_item": {
+  "op_cash_flow": {
+   "n": 45,
+   "chunk_hit_at_3_user": 2.2,
+   "chunk_hit_at_3_label": 66.7
+  },
+  "capex": {
+   "n": 31,
+   "chunk_hit_at_3_user": 6.5,
+   "chunk_hit_at_3_label": 16.1
+  },
+  "cash": {
+   "n": 42,
+   "chunk_hit_at_3_user": 7.1,
+   "chunk_hit_at_3_label": 57.1
+  },
+  "total_assets": {
+   "n": 45,
+   "chunk_hit_at_3_user": 8.9,
+   "chunk_hit_at_3_label": 2.2
+  },
+  "rnd": {
+   "n": 17,
+   "chunk_hit_at_3_user": 11.8,
+   "chunk_hit_at_3_label": 58.8
+  },
+  "total_liabilities": {
+   "n": 33,
+   "chunk_hit_at_3_user": 12.1,
+   "chunk_hit_at_3_label": 12.1
+  },
+  "revenue": {
+   "n": 45,
+   "chunk_hit_at_3_user": 13.3,
+   "chunk_hit_at_3_label": 24.4
+  },
+  "net_income": {
+   "n": 42,
+   "chunk_hit_at_3_user": 16.7,
+   "chunk_hit_at_3_label": 69.0
+  },
+  "income_tax": {
+   "n": 40,
+   "chunk_hit_at_3_user": 22.5,
+   "chunk_hit_at_3_label": 70.0
+  },
+  "operating_income": {
+   "n": 33,
+   "chunk_hit_at_3_user": 24.2,
+   "chunk_hit_at_3_label": 66.7
+  },
+  "equity": {
+   "n": 39,
+   "chunk_hit_at_3_user": 28.2,
+   "chunk_hit_at_3_label": 43.6
+  },
+  "eps_diluted": {
+   "n": 45,
+   "chunk_hit_at_3_user": 80.0,
+   "chunk_hit_at_3_label": 91.1
+  }
+ }
+}

@@ -1,0 +1,457 @@
+{"id": "GOOGL_2023_revenue_label", "query": "Alphabet Inc. Revenues fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2023_net_income_label", "query": "Alphabet Inc. Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2023_operating_income_label", "query": "Alphabet Inc. Operating Income (Loss) fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2023_eps_diluted_label", "query": "Alphabet Inc. Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2023_rnd_label", "query": "Alphabet Inc. Research and Development Expense fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2023_op_cash_flow_label", "query": "Alphabet Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2023_capex_label", "query": "Alphabet Inc. Payments to Acquire Property, Plant, and Equipment fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2023_income_tax_label", "query": "Alphabet Inc. Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2023_total_assets_label", "query": "Alphabet Inc. Assets fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html"]}
+{"id": "GOOGL_2023_cash_label", "query": "Alphabet Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2023_equity_label", "query": "Alphabet Inc. Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2023_total_liabilities_label", "query": "Alphabet Inc. Liabilities fiscal year 2023", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html"]}
+{"id": "GOOGL_2024_revenue_label", "query": "Alphabet Inc. Revenues fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_net_income_label", "query": "Alphabet Inc. Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_operating_income_label", "query": "Alphabet Inc. Operating Income (Loss) fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_eps_diluted_label", "query": "Alphabet Inc. Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_rnd_label", "query": "Alphabet Inc. Research and Development Expense fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_op_cash_flow_label", "query": "Alphabet Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_capex_label", "query": "Alphabet Inc. Payments to Acquire Property, Plant, and Equipment fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_income_tax_label", "query": "Alphabet Inc. Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_total_assets_label", "query": "Alphabet Inc. Assets fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_cash_label", "query": "Alphabet Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_equity_label", "query": "Alphabet Inc. Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2024_total_liabilities_label", "query": "Alphabet Inc. Liabilities fiscal year 2024", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_revenue_label", "query": "Alphabet Inc. Revenues fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_net_income_label", "query": "Alphabet Inc. Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_operating_income_label", "query": "Alphabet Inc. Operating Income (Loss) fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_eps_diluted_label", "query": "Alphabet Inc. Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_rnd_label", "query": "Alphabet Inc. Research and Development Expense fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_op_cash_flow_label", "query": "Alphabet Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_capex_label", "query": "Alphabet Inc. Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_income_tax_label", "query": "Alphabet Inc. Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_total_assets_label", "query": "Alphabet Inc. Assets fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_cash_label", "query": "Alphabet Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_equity_label", "query": "Alphabet Inc. Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "GOOGL_2025_total_liabilities_label", "query": "Alphabet Inc. Liabilities fiscal year 2025", "expected_files": ["GOOGL_10K_FY2025.html"]}
+{"id": "META_2023_revenue_label", "query": "Meta Platforms, Inc. Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2023", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2023_net_income_label", "query": "Meta Platforms, Inc. Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2023_operating_income_label", "query": "Meta Platforms, Inc. Operating Income (Loss) fiscal year 2023", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2023_eps_diluted_label", "query": "Meta Platforms, Inc. Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2023_rnd_label", "query": "Meta Platforms, Inc. Research and Development Expense fiscal year 2023", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2023_op_cash_flow_label", "query": "Meta Platforms, Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2023_capex_label", "query": "Meta Platforms, Inc. Payments to Acquire Property, Plant, and Equipment fiscal year 2023", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2023_income_tax_label", "query": "Meta Platforms, Inc. Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2023_total_assets_label", "query": "Meta Platforms, Inc. Assets fiscal year 2023", "expected_files": ["META_10K_FY2024.html"]}
+{"id": "META_2023_cash_label", "query": "Meta Platforms, Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2023_equity_label", "query": "Meta Platforms, Inc. Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2023_total_liabilities_label", "query": "Meta Platforms, Inc. Liabilities fiscal year 2023", "expected_files": ["META_10K_FY2024.html"]}
+{"id": "META_2024_revenue_label", "query": "Meta Platforms, Inc. Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_net_income_label", "query": "Meta Platforms, Inc. Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_operating_income_label", "query": "Meta Platforms, Inc. Operating Income (Loss) fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_eps_diluted_label", "query": "Meta Platforms, Inc. Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_rnd_label", "query": "Meta Platforms, Inc. Research and Development Expense fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_op_cash_flow_label", "query": "Meta Platforms, Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_capex_label", "query": "Meta Platforms, Inc. Payments to Acquire Property, Plant, and Equipment fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_income_tax_label", "query": "Meta Platforms, Inc. Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_total_assets_label", "query": "Meta Platforms, Inc. Assets fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_cash_label", "query": "Meta Platforms, Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_equity_label", "query": "Meta Platforms, Inc. Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2024_total_liabilities_label", "query": "Meta Platforms, Inc. Liabilities fiscal year 2024", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"]}
+{"id": "META_2025_revenue_label", "query": "Meta Platforms, Inc. Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_net_income_label", "query": "Meta Platforms, Inc. Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_operating_income_label", "query": "Meta Platforms, Inc. Operating Income (Loss) fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_eps_diluted_label", "query": "Meta Platforms, Inc. Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_rnd_label", "query": "Meta Platforms, Inc. Research and Development Expense fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_op_cash_flow_label", "query": "Meta Platforms, Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_capex_label", "query": "Meta Platforms, Inc. Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_income_tax_label", "query": "Meta Platforms, Inc. Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_total_assets_label", "query": "Meta Platforms, Inc. Assets fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_cash_label", "query": "Meta Platforms, Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_equity_label", "query": "Meta Platforms, Inc. Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "META_2025_total_liabilities_label", "query": "Meta Platforms, Inc. Liabilities fiscal year 2025", "expected_files": ["META_10K_FY2025.html"]}
+{"id": "AMZN_2023_revenue_label", "query": "AMAZON.COM, INC. Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2023", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2023_net_income_label", "query": "AMAZON.COM, INC. Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2023_operating_income_label", "query": "AMAZON.COM, INC. Operating Income (Loss) fiscal year 2023", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2023_eps_diluted_label", "query": "AMAZON.COM, INC. Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2023_op_cash_flow_label", "query": "AMAZON.COM, INC. Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2023_income_tax_label", "query": "AMAZON.COM, INC. Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2023_total_assets_label", "query": "AMAZON.COM, INC. Assets fiscal year 2023", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2023_cash_label", "query": "AMAZON.COM, INC. Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html"]}
+{"id": "AMZN_2023_equity_label", "query": "AMAZON.COM, INC. Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2024_revenue_label", "query": "AMAZON.COM, INC. Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2024", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2024_net_income_label", "query": "AMAZON.COM, INC. Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2024_operating_income_label", "query": "AMAZON.COM, INC. Operating Income (Loss) fiscal year 2024", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2024_eps_diluted_label", "query": "AMAZON.COM, INC. Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2024_op_cash_flow_label", "query": "AMAZON.COM, INC. Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2024_income_tax_label", "query": "AMAZON.COM, INC. Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2024_total_assets_label", "query": "AMAZON.COM, INC. Assets fiscal year 2024", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2024_cash_label", "query": "AMAZON.COM, INC. Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2024_equity_label", "query": "AMAZON.COM, INC. Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2025_revenue_label", "query": "AMAZON.COM, INC. Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2025", "expected_files": ["AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2025_net_income_label", "query": "AMAZON.COM, INC. Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2025_operating_income_label", "query": "AMAZON.COM, INC. Operating Income (Loss) fiscal year 2025", "expected_files": ["AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2025_eps_diluted_label", "query": "AMAZON.COM, INC. Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2025_op_cash_flow_label", "query": "AMAZON.COM, INC. Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2025_income_tax_label", "query": "AMAZON.COM, INC. Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2025_total_assets_label", "query": "AMAZON.COM, INC. Assets fiscal year 2025", "expected_files": ["AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2025_cash_label", "query": "AMAZON.COM, INC. Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["AMZN_10K_FY2025.html"]}
+{"id": "AMZN_2025_equity_label", "query": "AMAZON.COM, INC. Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["AMZN_10K_FY2025.html"]}
+{"id": "TSLA_2023_revenue_label", "query": "Tesla, Inc. Revenues fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2023_net_income_label", "query": "Tesla, Inc. Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2023_operating_income_label", "query": "Tesla, Inc. Operating Income (Loss) fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2023_eps_diluted_label", "query": "Tesla, Inc. Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2023_rnd_label", "query": "Tesla, Inc. Research and Development Expense fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2023_op_cash_flow_label", "query": "Tesla, Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2023_capex_label", "query": "Tesla, Inc. Payments to Acquire Property, Plant, and Equipment fiscal year 2023", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2023_income_tax_label", "query": "Tesla, Inc. Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2023_total_assets_label", "query": "Tesla, Inc. Assets fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html"]}
+{"id": "TSLA_2023_cash_label", "query": "Tesla, Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2023_equity_label", "query": "Tesla, Inc. Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2023_total_liabilities_label", "query": "Tesla, Inc. Liabilities fiscal year 2023", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html"]}
+{"id": "TSLA_2024_revenue_label", "query": "Tesla, Inc. Revenues fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_net_income_label", "query": "Tesla, Inc. Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_operating_income_label", "query": "Tesla, Inc. Operating Income (Loss) fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_eps_diluted_label", "query": "Tesla, Inc. Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_rnd_label", "query": "Tesla, Inc. Research and Development Expense fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_op_cash_flow_label", "query": "Tesla, Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_capex_label", "query": "Tesla, Inc. Payments to Acquire Property, Plant, and Equipment fiscal year 2024", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_income_tax_label", "query": "Tesla, Inc. Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_total_assets_label", "query": "Tesla, Inc. Assets fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_cash_label", "query": "Tesla, Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_equity_label", "query": "Tesla, Inc. Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2024_total_liabilities_label", "query": "Tesla, Inc. Liabilities fiscal year 2024", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_revenue_label", "query": "Tesla, Inc. Revenues fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_net_income_label", "query": "Tesla, Inc. Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_operating_income_label", "query": "Tesla, Inc. Operating Income (Loss) fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_eps_diluted_label", "query": "Tesla, Inc. Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_rnd_label", "query": "Tesla, Inc. Research and Development Expense fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_op_cash_flow_label", "query": "Tesla, Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_capex_label", "query": "Tesla, Inc. Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_income_tax_label", "query": "Tesla, Inc. Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_total_assets_label", "query": "Tesla, Inc. Assets fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_cash_label", "query": "Tesla, Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_equity_label", "query": "Tesla, Inc. Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "TSLA_2025_total_liabilities_label", "query": "Tesla, Inc. Liabilities fiscal year 2025", "expected_files": ["TSLA_10K_FY2025.html"]}
+{"id": "KO_2023_revenue_label", "query": "COCA COLA CO Revenues fiscal year 2023", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2023_net_income_label", "query": "COCA COLA CO Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2023_operating_income_label", "query": "COCA COLA CO Operating Income (Loss) fiscal year 2023", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2023_eps_diluted_label", "query": "COCA COLA CO Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2023_op_cash_flow_label", "query": "COCA COLA CO Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2023_capex_label", "query": "COCA COLA CO Payments to Acquire Property, Plant, and Equipment fiscal year 2023", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2023_income_tax_label", "query": "COCA COLA CO Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2023_total_assets_label", "query": "COCA COLA CO Assets fiscal year 2023", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html"]}
+{"id": "KO_2023_cash_label", "query": "COCA COLA CO Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2023_equity_label", "query": "COCA COLA CO Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2024_revenue_label", "query": "COCA COLA CO Revenues fiscal year 2024", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2024_net_income_label", "query": "COCA COLA CO Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2024_operating_income_label", "query": "COCA COLA CO Operating Income (Loss) fiscal year 2024", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2024_eps_diluted_label", "query": "COCA COLA CO Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2024_op_cash_flow_label", "query": "COCA COLA CO Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2024_capex_label", "query": "COCA COLA CO Payments to Acquire Property, Plant, and Equipment fiscal year 2024", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2024_income_tax_label", "query": "COCA COLA CO Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2024_total_assets_label", "query": "COCA COLA CO Assets fiscal year 2024", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2024_cash_label", "query": "COCA COLA CO Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2024_equity_label", "query": "COCA COLA CO Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"]}
+{"id": "KO_2025_revenue_label", "query": "COCA COLA CO Revenues fiscal year 2025", "expected_files": ["KO_10K_FY2025.html"]}
+{"id": "KO_2025_net_income_label", "query": "COCA COLA CO Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["KO_10K_FY2025.html"]}
+{"id": "KO_2025_operating_income_label", "query": "COCA COLA CO Operating Income (Loss) fiscal year 2025", "expected_files": ["KO_10K_FY2025.html"]}
+{"id": "KO_2025_eps_diluted_label", "query": "COCA COLA CO Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["KO_10K_FY2025.html"]}
+{"id": "KO_2025_op_cash_flow_label", "query": "COCA COLA CO Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["KO_10K_FY2025.html"]}
+{"id": "KO_2025_capex_label", "query": "COCA COLA CO Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["KO_10K_FY2025.html"]}
+{"id": "KO_2025_income_tax_label", "query": "COCA COLA CO Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["KO_10K_FY2025.html"]}
+{"id": "KO_2025_total_assets_label", "query": "COCA COLA CO Assets fiscal year 2025", "expected_files": ["KO_10K_FY2025.html"]}
+{"id": "KO_2025_cash_label", "query": "COCA COLA CO Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["KO_10K_FY2025.html"]}
+{"id": "KO_2025_equity_label", "query": "COCA COLA CO Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["KO_10K_FY2025.html"]}
+{"id": "PEP_2023_revenue_label", "query": "PEPSICO INC Revenues fiscal year 2023", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2023_net_income_label", "query": "PEPSICO INC Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2023_operating_income_label", "query": "PEPSICO INC Operating Income (Loss) fiscal year 2023", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2023_eps_diluted_label", "query": "PEPSICO INC Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2023_op_cash_flow_label", "query": "PEPSICO INC Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2023_income_tax_label", "query": "PEPSICO INC Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2023_total_assets_label", "query": "PEPSICO INC Assets fiscal year 2023", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html"]}
+{"id": "PEP_2023_cash_label", "query": "PEPSICO INC Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html"]}
+{"id": "PEP_2023_equity_label", "query": "PEPSICO INC Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2023_total_liabilities_label", "query": "PEPSICO INC Liabilities fiscal year 2023", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html"]}
+{"id": "PEP_2024_revenue_label", "query": "PEPSICO INC Revenues fiscal year 2024", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2024_net_income_label", "query": "PEPSICO INC Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2024_operating_income_label", "query": "PEPSICO INC Operating Income (Loss) fiscal year 2024", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2024_eps_diluted_label", "query": "PEPSICO INC Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2024_op_cash_flow_label", "query": "PEPSICO INC Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2024_income_tax_label", "query": "PEPSICO INC Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2024_total_assets_label", "query": "PEPSICO INC Assets fiscal year 2024", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2024_cash_label", "query": "PEPSICO INC Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2024_equity_label", "query": "PEPSICO INC Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2024_total_liabilities_label", "query": "PEPSICO INC Liabilities fiscal year 2024", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"]}
+{"id": "PEP_2025_revenue_label", "query": "PEPSICO INC Revenues fiscal year 2025", "expected_files": ["PEP_10K_FY2025.html"]}
+{"id": "PEP_2025_net_income_label", "query": "PEPSICO INC Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["PEP_10K_FY2025.html"]}
+{"id": "PEP_2025_operating_income_label", "query": "PEPSICO INC Operating Income (Loss) fiscal year 2025", "expected_files": ["PEP_10K_FY2025.html"]}
+{"id": "PEP_2025_eps_diluted_label", "query": "PEPSICO INC Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["PEP_10K_FY2025.html"]}
+{"id": "PEP_2025_op_cash_flow_label", "query": "PEPSICO INC Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["PEP_10K_FY2025.html"]}
+{"id": "PEP_2025_income_tax_label", "query": "PEPSICO INC Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["PEP_10K_FY2025.html"]}
+{"id": "PEP_2025_total_assets_label", "query": "PEPSICO INC Assets fiscal year 2025", "expected_files": ["PEP_10K_FY2025.html"]}
+{"id": "PEP_2025_cash_label", "query": "PEPSICO INC Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["PEP_10K_FY2025.html"]}
+{"id": "PEP_2025_equity_label", "query": "PEPSICO INC Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["PEP_10K_FY2025.html"]}
+{"id": "PEP_2025_total_liabilities_label", "query": "PEPSICO INC Liabilities fiscal year 2025", "expected_files": ["PEP_10K_FY2025.html"]}
+{"id": "JNJ_2023_revenue_label", "query": "Johnson & Johnson Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2023", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2023_net_income_label", "query": "Johnson & Johnson Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2023_eps_diluted_label", "query": "Johnson & Johnson Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2023_op_cash_flow_label", "query": "Johnson & Johnson Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2023_capex_label", "query": "Johnson & Johnson Payments to Acquire Property, Plant, and Equipment fiscal year 2023", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2023_income_tax_label", "query": "Johnson & Johnson Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2023_total_assets_label", "query": "Johnson & Johnson Assets fiscal year 2023", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html"]}
+{"id": "JNJ_2023_cash_label", "query": "Johnson & Johnson Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2023_total_liabilities_label", "query": "Johnson & Johnson Liabilities fiscal year 2023", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html"]}
+{"id": "JNJ_2024_revenue_label", "query": "Johnson & Johnson Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2024", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2024_net_income_label", "query": "Johnson & Johnson Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2024_eps_diluted_label", "query": "Johnson & Johnson Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2024_rnd_label", "query": "Johnson & Johnson Research and Development Expense fiscal year 2024", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2024_op_cash_flow_label", "query": "Johnson & Johnson Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2024_capex_label", "query": "Johnson & Johnson Payments to Acquire Property, Plant, and Equipment fiscal year 2024", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2024_income_tax_label", "query": "Johnson & Johnson Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2024_total_assets_label", "query": "Johnson & Johnson Assets fiscal year 2024", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2024_cash_label", "query": "Johnson & Johnson Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2024_total_liabilities_label", "query": "Johnson & Johnson Liabilities fiscal year 2024", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2025_revenue_label", "query": "Johnson & Johnson Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2025", "expected_files": ["JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2025_net_income_label", "query": "Johnson & Johnson Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2025_eps_diluted_label", "query": "Johnson & Johnson Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2025_op_cash_flow_label", "query": "Johnson & Johnson Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2025_capex_label", "query": "Johnson & Johnson Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2025_income_tax_label", "query": "Johnson & Johnson Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2025_total_assets_label", "query": "Johnson & Johnson Assets fiscal year 2025", "expected_files": ["JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2025_cash_label", "query": "Johnson & Johnson Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["JNJ_10K_FY2025.html"]}
+{"id": "JNJ_2025_total_liabilities_label", "query": "Johnson & Johnson Liabilities fiscal year 2025", "expected_files": ["JNJ_10K_FY2025.html"]}
+{"id": "PFE_2023_revenue_label", "query": "PFIZER INC Revenues fiscal year 2023", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2023_net_income_label", "query": "PFIZER INC Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2023_eps_diluted_label", "query": "PFIZER INC Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2023_op_cash_flow_label", "query": "PFIZER INC Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2023_capex_label", "query": "PFIZER INC Payments to Acquire Property, Plant, and Equipment fiscal year 2023", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2023_income_tax_label", "query": "PFIZER INC Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2023_total_assets_label", "query": "PFIZER INC Assets fiscal year 2023", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html"]}
+{"id": "PFE_2023_cash_label", "query": "PFIZER INC Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2023_equity_label", "query": "PFIZER INC Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2023_total_liabilities_label", "query": "PFIZER INC Liabilities fiscal year 2023", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html"]}
+{"id": "PFE_2024_revenue_label", "query": "PFIZER INC Revenues fiscal year 2024", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2024_net_income_label", "query": "PFIZER INC Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2024_eps_diluted_label", "query": "PFIZER INC Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2024_op_cash_flow_label", "query": "PFIZER INC Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2024_capex_label", "query": "PFIZER INC Payments to Acquire Property, Plant, and Equipment fiscal year 2024", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2024_total_assets_label", "query": "PFIZER INC Assets fiscal year 2024", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2024_cash_label", "query": "PFIZER INC Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2024_equity_label", "query": "PFIZER INC Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2024_total_liabilities_label", "query": "PFIZER INC Liabilities fiscal year 2024", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2025_revenue_label", "query": "PFIZER INC Revenues fiscal year 2025", "expected_files": ["PFE_10K_FY2025.html"]}
+{"id": "PFE_2025_net_income_label", "query": "PFIZER INC Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["PFE_10K_FY2025.html"]}
+{"id": "PFE_2025_eps_diluted_label", "query": "PFIZER INC Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["PFE_10K_FY2025.html"]}
+{"id": "PFE_2025_op_cash_flow_label", "query": "PFIZER INC Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["PFE_10K_FY2025.html"]}
+{"id": "PFE_2025_capex_label", "query": "PFIZER INC Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["PFE_10K_FY2025.html"]}
+{"id": "PFE_2025_total_assets_label", "query": "PFIZER INC Assets fiscal year 2025", "expected_files": ["PFE_10K_FY2025.html"]}
+{"id": "PFE_2025_cash_label", "query": "PFIZER INC Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"]}
+{"id": "PFE_2025_equity_label", "query": "PFIZER INC Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["PFE_10K_FY2025.html"]}
+{"id": "PFE_2025_total_liabilities_label", "query": "PFIZER INC Liabilities fiscal year 2025", "expected_files": ["PFE_10K_FY2025.html"]}
+{"id": "XOM_2023_revenue_label", "query": "Exxon Mobil Corporation Revenues fiscal year 2023", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2023_net_income_label", "query": "Exxon Mobil Corporation Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2023_eps_diluted_label", "query": "Exxon Mobil Corporation Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2023_op_cash_flow_label", "query": "Exxon Mobil Corporation Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2023_capex_label", "query": "Exxon Mobil Corporation Payments to Acquire Property, Plant, and Equipment fiscal year 2023", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2023_income_tax_label", "query": "Exxon Mobil Corporation Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2023_total_assets_label", "query": "Exxon Mobil Corporation Assets fiscal year 2023", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2023_cash_label", "query": "Exxon Mobil Corporation Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html"]}
+{"id": "XOM_2023_equity_label", "query": "Exxon Mobil Corporation Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2023_total_liabilities_label", "query": "Exxon Mobil Corporation Liabilities fiscal year 2023", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html"]}
+{"id": "XOM_2024_revenue_label", "query": "Exxon Mobil Corporation Revenues fiscal year 2024", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2024_net_income_label", "query": "Exxon Mobil Corporation Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2024_eps_diluted_label", "query": "Exxon Mobil Corporation Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2024_rnd_label", "query": "Exxon Mobil Corporation Research and Development Expense fiscal year 2024", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2024_op_cash_flow_label", "query": "Exxon Mobil Corporation Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2024_capex_label", "query": "Exxon Mobil Corporation Payments to Acquire Property, Plant, and Equipment fiscal year 2024", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2024_income_tax_label", "query": "Exxon Mobil Corporation Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2024_total_assets_label", "query": "Exxon Mobil Corporation Assets fiscal year 2024", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2024_cash_label", "query": "Exxon Mobil Corporation Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2024_equity_label", "query": "Exxon Mobil Corporation Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2024_total_liabilities_label", "query": "Exxon Mobil Corporation Liabilities fiscal year 2024", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_revenue_label", "query": "Exxon Mobil Corporation Revenues fiscal year 2025", "expected_files": ["XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_net_income_label", "query": "Exxon Mobil Corporation Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_eps_diluted_label", "query": "Exxon Mobil Corporation Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_rnd_label", "query": "Exxon Mobil Corporation Research and Development Expense fiscal year 2025", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_op_cash_flow_label", "query": "Exxon Mobil Corporation Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_capex_label", "query": "Exxon Mobil Corporation Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_income_tax_label", "query": "Exxon Mobil Corporation Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_total_assets_label", "query": "Exxon Mobil Corporation Assets fiscal year 2025", "expected_files": ["XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_cash_label", "query": "Exxon Mobil Corporation Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_equity_label", "query": "Exxon Mobil Corporation Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["XOM_10K_FY2025.html"]}
+{"id": "XOM_2025_total_liabilities_label", "query": "Exxon Mobil Corporation Liabilities fiscal year 2025", "expected_files": ["XOM_10K_FY2025.html"]}
+{"id": "CVX_2023_revenue_label", "query": "Chevron Corp Revenues fiscal year 2023", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2023_net_income_label", "query": "Chevron Corp Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2023_eps_diluted_label", "query": "Chevron Corp Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2023_op_cash_flow_label", "query": "Chevron Corp Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2023_income_tax_label", "query": "Chevron Corp Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2023_total_assets_label", "query": "Chevron Corp Assets fiscal year 2023", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html"]}
+{"id": "CVX_2023_cash_label", "query": "Chevron Corp Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2023_equity_label", "query": "Chevron Corp Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2023_total_liabilities_label", "query": "Chevron Corp Liabilities fiscal year 2023", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html"]}
+{"id": "CVX_2024_revenue_label", "query": "Chevron Corp Revenues fiscal year 2024", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2024_net_income_label", "query": "Chevron Corp Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2024_eps_diluted_label", "query": "Chevron Corp Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2024_op_cash_flow_label", "query": "Chevron Corp Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2024_income_tax_label", "query": "Chevron Corp Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2024_total_assets_label", "query": "Chevron Corp Assets fiscal year 2024", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2024_equity_label", "query": "Chevron Corp Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2024_total_liabilities_label", "query": "Chevron Corp Liabilities fiscal year 2024", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"]}
+{"id": "CVX_2025_revenue_label", "query": "Chevron Corp Revenues fiscal year 2025", "expected_files": ["CVX_10K_FY2025.html"]}
+{"id": "CVX_2025_net_income_label", "query": "Chevron Corp Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["CVX_10K_FY2025.html"]}
+{"id": "CVX_2025_eps_diluted_label", "query": "Chevron Corp Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["CVX_10K_FY2025.html"]}
+{"id": "CVX_2025_op_cash_flow_label", "query": "Chevron Corp Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["CVX_10K_FY2025.html"]}
+{"id": "CVX_2025_income_tax_label", "query": "Chevron Corp Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["CVX_10K_FY2025.html"]}
+{"id": "CVX_2025_total_assets_label", "query": "Chevron Corp Assets fiscal year 2025", "expected_files": ["CVX_10K_FY2025.html"]}
+{"id": "CVX_2025_equity_label", "query": "Chevron Corp Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["CVX_10K_FY2025.html"]}
+{"id": "CVX_2025_total_liabilities_label", "query": "Chevron Corp Liabilities fiscal year 2025", "expected_files": ["CVX_10K_FY2025.html"]}
+{"id": "CAT_2023_revenue_label", "query": "CATERPILLAR INC Revenues fiscal year 2023", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2023_operating_income_label", "query": "CATERPILLAR INC Operating Income (Loss) fiscal year 2023", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2023_eps_diluted_label", "query": "CATERPILLAR INC Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2023_rnd_label", "query": "CATERPILLAR INC Research and Development Expense fiscal year 2023", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2023_op_cash_flow_label", "query": "CATERPILLAR INC Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2023_capex_label", "query": "CATERPILLAR INC Payments to Acquire Property, Plant, and Equipment fiscal year 2023", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2023_income_tax_label", "query": "CATERPILLAR INC Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2023_total_assets_label", "query": "CATERPILLAR INC Assets fiscal year 2023", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html"]}
+{"id": "CAT_2023_cash_label", "query": "CATERPILLAR INC Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html"]}
+{"id": "CAT_2023_total_liabilities_label", "query": "CATERPILLAR INC Liabilities fiscal year 2023", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html"]}
+{"id": "CAT_2024_revenue_label", "query": "CATERPILLAR INC Revenues fiscal year 2024", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2024_operating_income_label", "query": "CATERPILLAR INC Operating Income (Loss) fiscal year 2024", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2024_eps_diluted_label", "query": "CATERPILLAR INC Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2024_rnd_label", "query": "CATERPILLAR INC Research and Development Expense fiscal year 2024", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2024_op_cash_flow_label", "query": "CATERPILLAR INC Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2024_capex_label", "query": "CATERPILLAR INC Payments to Acquire Property, Plant, and Equipment fiscal year 2024", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2024_income_tax_label", "query": "CATERPILLAR INC Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2024_total_assets_label", "query": "CATERPILLAR INC Assets fiscal year 2024", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2024_cash_label", "query": "CATERPILLAR INC Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2024_total_liabilities_label", "query": "CATERPILLAR INC Liabilities fiscal year 2024", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"]}
+{"id": "CAT_2025_revenue_label", "query": "CATERPILLAR INC Revenues fiscal year 2025", "expected_files": ["CAT_10K_FY2025.html"]}
+{"id": "CAT_2025_operating_income_label", "query": "CATERPILLAR INC Operating Income (Loss) fiscal year 2025", "expected_files": ["CAT_10K_FY2025.html"]}
+{"id": "CAT_2025_eps_diluted_label", "query": "CATERPILLAR INC Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["CAT_10K_FY2025.html"]}
+{"id": "CAT_2025_rnd_label", "query": "CATERPILLAR INC Research and Development Expense fiscal year 2025", "expected_files": ["CAT_10K_FY2025.html"]}
+{"id": "CAT_2025_op_cash_flow_label", "query": "CATERPILLAR INC Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["CAT_10K_FY2025.html"]}
+{"id": "CAT_2025_capex_label", "query": "CATERPILLAR INC Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["CAT_10K_FY2025.html"]}
+{"id": "CAT_2025_income_tax_label", "query": "CATERPILLAR INC Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["CAT_10K_FY2025.html"]}
+{"id": "CAT_2025_total_assets_label", "query": "CATERPILLAR INC Assets fiscal year 2025", "expected_files": ["CAT_10K_FY2025.html"]}
+{"id": "CAT_2025_cash_label", "query": "CATERPILLAR INC Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["CAT_10K_FY2025.html"]}
+{"id": "CAT_2025_total_liabilities_label", "query": "CATERPILLAR INC Liabilities fiscal year 2025", "expected_files": ["CAT_10K_FY2025.html"]}
+{"id": "UNP_2023_revenue_label", "query": "UNION PACIFIC CORP Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2023_net_income_label", "query": "UNION PACIFIC CORP Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2023_operating_income_label", "query": "UNION PACIFIC CORP Operating Income (Loss) fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2023_eps_diluted_label", "query": "UNION PACIFIC CORP Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2023_op_cash_flow_label", "query": "UNION PACIFIC CORP Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2023_capex_label", "query": "UNION PACIFIC CORP Payments to Acquire Property, Plant, and Equipment fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2023_income_tax_label", "query": "UNION PACIFIC CORP Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2023_total_assets_label", "query": "UNION PACIFIC CORP Assets fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html"]}
+{"id": "UNP_2023_cash_label", "query": "UNION PACIFIC CORP Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2023_equity_label", "query": "UNION PACIFIC CORP Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2023_total_liabilities_label", "query": "UNION PACIFIC CORP Liabilities fiscal year 2023", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html"]}
+{"id": "UNP_2024_revenue_label", "query": "UNION PACIFIC CORP Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2024_net_income_label", "query": "UNION PACIFIC CORP Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2024_operating_income_label", "query": "UNION PACIFIC CORP Operating Income (Loss) fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2024_eps_diluted_label", "query": "UNION PACIFIC CORP Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2024_op_cash_flow_label", "query": "UNION PACIFIC CORP Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2024_capex_label", "query": "UNION PACIFIC CORP Payments to Acquire Property, Plant, and Equipment fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2024_income_tax_label", "query": "UNION PACIFIC CORP Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2024_total_assets_label", "query": "UNION PACIFIC CORP Assets fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2024_cash_label", "query": "UNION PACIFIC CORP Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2024_equity_label", "query": "UNION PACIFIC CORP Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2024_total_liabilities_label", "query": "UNION PACIFIC CORP Liabilities fiscal year 2024", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_revenue_label", "query": "UNION PACIFIC CORP Revenue from Contract with Customer, Excluding Assessed Tax fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_net_income_label", "query": "UNION PACIFIC CORP Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_operating_income_label", "query": "UNION PACIFIC CORP Operating Income (Loss) fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_eps_diluted_label", "query": "UNION PACIFIC CORP Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_op_cash_flow_label", "query": "UNION PACIFIC CORP Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_capex_label", "query": "UNION PACIFIC CORP Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_income_tax_label", "query": "UNION PACIFIC CORP Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_total_assets_label", "query": "UNION PACIFIC CORP Assets fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_cash_label", "query": "UNION PACIFIC CORP Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_equity_label", "query": "UNION PACIFIC CORP Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "UNP_2025_total_liabilities_label", "query": "UNION PACIFIC CORP Liabilities fiscal year 2025", "expected_files": ["UNP_10K_FY2025.html"]}
+{"id": "MCD_2023_revenue_label", "query": "MCDONALDS CORP Revenues fiscal year 2023", "expected_files": ["MCD_10K_FY2023.html", "MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2023_net_income_label", "query": "MCDONALDS CORP Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["MCD_10K_FY2023.html", "MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2023_operating_income_label", "query": "MCDONALDS CORP Operating Income (Loss) fiscal year 2023", "expected_files": ["MCD_10K_FY2023.html", "MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2023_eps_diluted_label", "query": "MCDONALDS CORP Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["MCD_10K_FY2023.html", "MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2023_op_cash_flow_label", "query": "MCDONALDS CORP Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2023_capex_label", "query": "MCDONALDS CORP Payments to Acquire Property, Plant, and Equipment fiscal year 2023", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2023_income_tax_label", "query": "MCDONALDS CORP Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["MCD_10K_FY2023.html", "MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2023_total_assets_label", "query": "MCDONALDS CORP Assets fiscal year 2023", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2023_cash_label", "query": "MCDONALDS CORP Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2023_equity_label", "query": "MCDONALDS CORP Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2024_revenue_label", "query": "MCDONALDS CORP Revenues fiscal year 2024", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2024_net_income_label", "query": "MCDONALDS CORP Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2024_operating_income_label", "query": "MCDONALDS CORP Operating Income (Loss) fiscal year 2024", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2024_eps_diluted_label", "query": "MCDONALDS CORP Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2024_op_cash_flow_label", "query": "MCDONALDS CORP Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2024_capex_label", "query": "MCDONALDS CORP Payments to Acquire Property, Plant, and Equipment fiscal year 2024", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2024_income_tax_label", "query": "MCDONALDS CORP Income Tax Expense (Benefit) fiscal year 2024", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2024_total_assets_label", "query": "MCDONALDS CORP Assets fiscal year 2024", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2024_cash_label", "query": "MCDONALDS CORP Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2024_equity_label", "query": "MCDONALDS CORP Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"]}
+{"id": "MCD_2025_revenue_label", "query": "MCDONALDS CORP Revenues fiscal year 2025", "expected_files": ["MCD_10K_FY2025.html"]}
+{"id": "MCD_2025_net_income_label", "query": "MCDONALDS CORP Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["MCD_10K_FY2025.html"]}
+{"id": "MCD_2025_operating_income_label", "query": "MCDONALDS CORP Operating Income (Loss) fiscal year 2025", "expected_files": ["MCD_10K_FY2025.html"]}
+{"id": "MCD_2025_eps_diluted_label", "query": "MCDONALDS CORP Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["MCD_10K_FY2025.html"]}
+{"id": "MCD_2025_op_cash_flow_label", "query": "MCDONALDS CORP Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["MCD_10K_FY2025.html"]}
+{"id": "MCD_2025_capex_label", "query": "MCDONALDS CORP Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["MCD_10K_FY2025.html"]}
+{"id": "MCD_2025_income_tax_label", "query": "MCDONALDS CORP Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["MCD_10K_FY2025.html"]}
+{"id": "MCD_2025_total_assets_label", "query": "MCDONALDS CORP Assets fiscal year 2025", "expected_files": ["MCD_10K_FY2025.html"]}
+{"id": "MCD_2025_equity_label", "query": "MCDONALDS CORP Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["MCD_10K_FY2025.html"]}
+{"id": "LMT_2023_revenue_label", "query": "LOCKHEED MARTIN CORPORATION Revenues fiscal year 2023", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2023_net_income_label", "query": "LOCKHEED MARTIN CORPORATION Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2023_operating_income_label", "query": "LOCKHEED MARTIN CORPORATION Operating Income (Loss) fiscal year 2023", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2023_eps_diluted_label", "query": "LOCKHEED MARTIN CORPORATION Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2023_rnd_label", "query": "LOCKHEED MARTIN CORPORATION Research and Development Expense fiscal year 2023", "expected_files": ["LMT_10K_FY2025.html"]}
+{"id": "LMT_2023_op_cash_flow_label", "query": "LOCKHEED MARTIN CORPORATION Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2023_income_tax_label", "query": "LOCKHEED MARTIN CORPORATION Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2023_total_assets_label", "query": "LOCKHEED MARTIN CORPORATION Assets fiscal year 2023", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html"]}
+{"id": "LMT_2023_cash_label", "query": "LOCKHEED MARTIN CORPORATION Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2023_equity_label", "query": "LOCKHEED MARTIN CORPORATION Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2023_total_liabilities_label", "query": "LOCKHEED MARTIN CORPORATION Liabilities fiscal year 2023", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html"]}
+{"id": "LMT_2024_revenue_label", "query": "LOCKHEED MARTIN CORPORATION Revenues fiscal year 2024", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2024_net_income_label", "query": "LOCKHEED MARTIN CORPORATION Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2024_operating_income_label", "query": "LOCKHEED MARTIN CORPORATION Operating Income (Loss) fiscal year 2024", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2024_eps_diluted_label", "query": "LOCKHEED MARTIN CORPORATION Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2024_op_cash_flow_label", "query": "LOCKHEED MARTIN CORPORATION Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2024_total_assets_label", "query": "LOCKHEED MARTIN CORPORATION Assets fiscal year 2024", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2024_cash_label", "query": "LOCKHEED MARTIN CORPORATION Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2024_equity_label", "query": "LOCKHEED MARTIN CORPORATION Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2024_total_liabilities_label", "query": "LOCKHEED MARTIN CORPORATION Liabilities fiscal year 2024", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2025_revenue_label", "query": "LOCKHEED MARTIN CORPORATION Revenues fiscal year 2025", "expected_files": ["LMT_10K_FY2025.html"]}
+{"id": "LMT_2025_net_income_label", "query": "LOCKHEED MARTIN CORPORATION Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["LMT_10K_FY2025.html"]}
+{"id": "LMT_2025_operating_income_label", "query": "LOCKHEED MARTIN CORPORATION Operating Income (Loss) fiscal year 2025", "expected_files": ["LMT_10K_FY2025.html"]}
+{"id": "LMT_2025_eps_diluted_label", "query": "LOCKHEED MARTIN CORPORATION Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["LMT_10K_FY2025.html"]}
+{"id": "LMT_2025_rnd_label", "query": "LOCKHEED MARTIN CORPORATION Research and Development Expense fiscal year 2025", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2025.html"]}
+{"id": "LMT_2025_op_cash_flow_label", "query": "LOCKHEED MARTIN CORPORATION Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["LMT_10K_FY2025.html"]}
+{"id": "LMT_2025_total_assets_label", "query": "LOCKHEED MARTIN CORPORATION Assets fiscal year 2025", "expected_files": ["LMT_10K_FY2025.html"]}
+{"id": "LMT_2025_cash_label", "query": "LOCKHEED MARTIN CORPORATION Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["LMT_10K_FY2025.html"]}
+{"id": "LMT_2025_equity_label", "query": "LOCKHEED MARTIN CORPORATION Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["LMT_10K_FY2025.html"]}
+{"id": "LMT_2025_total_liabilities_label", "query": "LOCKHEED MARTIN CORPORATION Liabilities fiscal year 2025", "expected_files": ["LMT_10K_FY2025.html"]}
+{"id": "ABBV_2023_revenue_label", "query": "AbbVie Inc. Revenues fiscal year 2023", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2023_net_income_label", "query": "AbbVie Inc. Net Income (Loss) Attributable to Parent fiscal year 2023", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2023_operating_income_label", "query": "AbbVie Inc. Operating Income (Loss) fiscal year 2023", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2023_eps_diluted_label", "query": "AbbVie Inc. Earnings Per Share, Diluted fiscal year 2023", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2023_op_cash_flow_label", "query": "AbbVie Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2023", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2023_income_tax_label", "query": "AbbVie Inc. Income Tax Expense (Benefit) fiscal year 2023", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2023_total_assets_label", "query": "AbbVie Inc. Assets fiscal year 2023", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html"]}
+{"id": "ABBV_2023_cash_label", "query": "AbbVie Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2023", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2023_equity_label", "query": "AbbVie Inc. Stockholders' Equity Attributable to Parent fiscal year 2023", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html"]}
+{"id": "ABBV_2024_revenue_label", "query": "AbbVie Inc. Revenues fiscal year 2024", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2024_net_income_label", "query": "AbbVie Inc. Net Income (Loss) Attributable to Parent fiscal year 2024", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2024_operating_income_label", "query": "AbbVie Inc. Operating Income (Loss) fiscal year 2024", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2024_eps_diluted_label", "query": "AbbVie Inc. Earnings Per Share, Diluted fiscal year 2024", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2024_op_cash_flow_label", "query": "AbbVie Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2024", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2024_total_assets_label", "query": "AbbVie Inc. Assets fiscal year 2024", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2024_cash_label", "query": "AbbVie Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2024", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2024_equity_label", "query": "AbbVie Inc. Stockholders' Equity Attributable to Parent fiscal year 2024", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2025_revenue_label", "query": "AbbVie Inc. Revenues fiscal year 2025", "expected_files": ["ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2025_net_income_label", "query": "AbbVie Inc. Net Income (Loss) Attributable to Parent fiscal year 2025", "expected_files": ["ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2025_operating_income_label", "query": "AbbVie Inc. Operating Income (Loss) fiscal year 2025", "expected_files": ["ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2025_eps_diluted_label", "query": "AbbVie Inc. Earnings Per Share, Diluted fiscal year 2025", "expected_files": ["ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2025_op_cash_flow_label", "query": "AbbVie Inc. Net Cash Provided by (Used in) Operating Activities fiscal year 2025", "expected_files": ["ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2025_capex_label", "query": "AbbVie Inc. Payments to Acquire Property, Plant, and Equipment fiscal year 2025", "expected_files": ["ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2025_income_tax_label", "query": "AbbVie Inc. Income Tax Expense (Benefit) fiscal year 2025", "expected_files": ["ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2025_total_assets_label", "query": "AbbVie Inc. Assets fiscal year 2025", "expected_files": ["ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2025_cash_label", "query": "AbbVie Inc. Cash and Cash Equivalents, at Carrying Value fiscal year 2025", "expected_files": ["ABBV_10K_FY2025.html"]}
+{"id": "ABBV_2025_equity_label", "query": "AbbVie Inc. Stockholders' Equity Attributable to Parent fiscal year 2025", "expected_files": ["ABBV_10K_FY2025.html"]}

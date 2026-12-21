@@ -1,0 +1,457 @@
+{"id": "GOOGL_2023_revenue_user", "query": "What were Google's total sales in 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_net_income_user", "query": "How much profit did Google make in 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_operating_income_user", "query": "What was Google's operating profit for 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_eps_diluted_user", "query": "What did Google earn per share in 2023, diluted?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_rnd_user", "query": "How much did Google spend on R&D in 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_op_cash_flow_user", "query": "How much cash did Google's operations bring in during 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_capex_user", "query": "What was Google's capex in 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_income_tax_user", "query": "How much did Google pay in income taxes for 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_total_assets_user", "query": "What were Google's total assets at the end of 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_cash_user", "query": "How much cash did Google have at the end of 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_equity_user", "query": "What was Google's shareholders' equity at year-end 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2023_total_liabilities_user", "query": "What were Google's total liabilities at the end of 2023?", "expected_files": ["GOOGL_10K_FY2023.html", "GOOGL_10K_FY2024.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_revenue_user", "query": "What were Google's total sales in 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_net_income_user", "query": "How much profit did Google make in 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_operating_income_user", "query": "What was Google's operating profit for 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_eps_diluted_user", "query": "What did Google earn per share in 2024, diluted?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_rnd_user", "query": "How much did Google spend on R&D in 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_op_cash_flow_user", "query": "How much cash did Google's operations bring in during 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_capex_user", "query": "What was Google's capex in 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_income_tax_user", "query": "How much did Google pay in income taxes for 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_total_assets_user", "query": "What were Google's total assets at the end of 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_cash_user", "query": "How much cash did Google have at the end of 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_equity_user", "query": "What was Google's shareholders' equity at year-end 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2024_total_liabilities_user", "query": "What were Google's total liabilities at the end of 2024?", "expected_files": ["GOOGL_10K_FY2024.html", "GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_revenue_user", "query": "What were Google's total sales in 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_net_income_user", "query": "How much profit did Google make in 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_operating_income_user", "query": "What was Google's operating profit for 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_eps_diluted_user", "query": "What did Google earn per share in 2025, diluted?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_rnd_user", "query": "How much did Google spend on R&D in 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_op_cash_flow_user", "query": "How much cash did Google's operations bring in during 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_capex_user", "query": "What was Google's capex in 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_income_tax_user", "query": "How much did Google pay in income taxes for 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_total_assets_user", "query": "What were Google's total assets at the end of 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_cash_user", "query": "How much cash did Google have at the end of 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_equity_user", "query": "What was Google's shareholders' equity at year-end 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "GOOGL_2025_total_liabilities_user", "query": "What were Google's total liabilities at the end of 2025?", "expected_files": ["GOOGL_10K_FY2025.html"], "filters": {"ticker": "GOOGL"}}
+{"id": "META_2023_revenue_user", "query": "What were Meta's total sales in 2023?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_net_income_user", "query": "How much profit did Meta make in 2023?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_operating_income_user", "query": "What was Meta's operating profit for 2023?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_eps_diluted_user", "query": "What did Meta earn per share in 2023, diluted?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_rnd_user", "query": "How much did Meta spend on R&D in 2023?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_op_cash_flow_user", "query": "How much cash did Meta's operations bring in during 2023?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_capex_user", "query": "What was Meta's capex in 2023?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_income_tax_user", "query": "How much did Meta pay in income taxes for 2023?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_total_assets_user", "query": "What were Meta's total assets at the end of 2023?", "expected_files": ["META_10K_FY2024.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_cash_user", "query": "How much cash did Meta have at the end of 2023?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_equity_user", "query": "What was Meta's shareholders' equity at year-end 2023?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2023_total_liabilities_user", "query": "What were Meta's total liabilities at the end of 2023?", "expected_files": ["META_10K_FY2024.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_revenue_user", "query": "What were Meta's total sales in 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_net_income_user", "query": "How much profit did Meta make in 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_operating_income_user", "query": "What was Meta's operating profit for 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_eps_diluted_user", "query": "What did Meta earn per share in 2024, diluted?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_rnd_user", "query": "How much did Meta spend on R&D in 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_op_cash_flow_user", "query": "How much cash did Meta's operations bring in during 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_capex_user", "query": "What was Meta's capex in 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_income_tax_user", "query": "How much did Meta pay in income taxes for 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_total_assets_user", "query": "What were Meta's total assets at the end of 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_cash_user", "query": "How much cash did Meta have at the end of 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_equity_user", "query": "What was Meta's shareholders' equity at year-end 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2024_total_liabilities_user", "query": "What were Meta's total liabilities at the end of 2024?", "expected_files": ["META_10K_FY2024.html", "META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_revenue_user", "query": "What were Meta's total sales in 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_net_income_user", "query": "How much profit did Meta make in 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_operating_income_user", "query": "What was Meta's operating profit for 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_eps_diluted_user", "query": "What did Meta earn per share in 2025, diluted?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_rnd_user", "query": "How much did Meta spend on R&D in 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_op_cash_flow_user", "query": "How much cash did Meta's operations bring in during 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_capex_user", "query": "What was Meta's capex in 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_income_tax_user", "query": "How much did Meta pay in income taxes for 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_total_assets_user", "query": "What were Meta's total assets at the end of 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_cash_user", "query": "How much cash did Meta have at the end of 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_equity_user", "query": "What was Meta's shareholders' equity at year-end 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "META_2025_total_liabilities_user", "query": "What were Meta's total liabilities at the end of 2025?", "expected_files": ["META_10K_FY2025.html"], "filters": {"ticker": "META"}}
+{"id": "AMZN_2023_revenue_user", "query": "What were Amazon's total sales in 2023?", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2023_net_income_user", "query": "How much profit did Amazon make in 2023?", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2023_operating_income_user", "query": "What was Amazon's operating profit for 2023?", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2023_eps_diluted_user", "query": "What did Amazon earn per share in 2023, diluted?", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2023_op_cash_flow_user", "query": "How much cash did Amazon's operations bring in during 2023?", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2023_income_tax_user", "query": "How much did Amazon pay in income taxes for 2023?", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2023_total_assets_user", "query": "What were Amazon's total assets at the end of 2023?", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2023_cash_user", "query": "How much cash did Amazon have at the end of 2023?", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2023_equity_user", "query": "What was Amazon's shareholders' equity at year-end 2023?", "expected_files": ["AMZN_10K_FY2023.html", "AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2024_revenue_user", "query": "What were Amazon's total sales in 2024?", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2024_net_income_user", "query": "How much profit did Amazon make in 2024?", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2024_operating_income_user", "query": "What was Amazon's operating profit for 2024?", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2024_eps_diluted_user", "query": "What did Amazon earn per share in 2024, diluted?", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2024_op_cash_flow_user", "query": "How much cash did Amazon's operations bring in during 2024?", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2024_income_tax_user", "query": "How much did Amazon pay in income taxes for 2024?", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2024_total_assets_user", "query": "What were Amazon's total assets at the end of 2024?", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2024_cash_user", "query": "How much cash did Amazon have at the end of 2024?", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2024_equity_user", "query": "What was Amazon's shareholders' equity at year-end 2024?", "expected_files": ["AMZN_10K_FY2024.html", "AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2025_revenue_user", "query": "What were Amazon's total sales in 2025?", "expected_files": ["AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2025_net_income_user", "query": "How much profit did Amazon make in 2025?", "expected_files": ["AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2025_operating_income_user", "query": "What was Amazon's operating profit for 2025?", "expected_files": ["AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2025_eps_diluted_user", "query": "What did Amazon earn per share in 2025, diluted?", "expected_files": ["AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2025_op_cash_flow_user", "query": "How much cash did Amazon's operations bring in during 2025?", "expected_files": ["AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2025_income_tax_user", "query": "How much did Amazon pay in income taxes for 2025?", "expected_files": ["AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2025_total_assets_user", "query": "What were Amazon's total assets at the end of 2025?", "expected_files": ["AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2025_cash_user", "query": "How much cash did Amazon have at the end of 2025?", "expected_files": ["AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "AMZN_2025_equity_user", "query": "What was Amazon's shareholders' equity at year-end 2025?", "expected_files": ["AMZN_10K_FY2025.html"], "filters": {"ticker": "AMZN"}}
+{"id": "TSLA_2023_revenue_user", "query": "What were Tesla's total sales in 2023?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_net_income_user", "query": "How much profit did Tesla make in 2023?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_operating_income_user", "query": "What was Tesla's operating profit for 2023?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_eps_diluted_user", "query": "What did Tesla earn per share in 2023, diluted?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_rnd_user", "query": "How much did Tesla spend on R&D in 2023?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_op_cash_flow_user", "query": "How much cash did Tesla's operations bring in during 2023?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_capex_user", "query": "What was Tesla's capex in 2023?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_income_tax_user", "query": "How much did Tesla pay in income taxes for 2023?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_total_assets_user", "query": "What were Tesla's total assets at the end of 2023?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_cash_user", "query": "How much cash did Tesla have at the end of 2023?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_equity_user", "query": "What was Tesla's shareholders' equity at year-end 2023?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2023_total_liabilities_user", "query": "What were Tesla's total liabilities at the end of 2023?", "expected_files": ["TSLA_10K_FY2023.html", "TSLA_10K_FY2024.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_revenue_user", "query": "What were Tesla's total sales in 2024?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_net_income_user", "query": "How much profit did Tesla make in 2024?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_operating_income_user", "query": "What was Tesla's operating profit for 2024?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_eps_diluted_user", "query": "What did Tesla earn per share in 2024, diluted?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_rnd_user", "query": "How much did Tesla spend on R&D in 2024?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_op_cash_flow_user", "query": "How much cash did Tesla's operations bring in during 2024?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_capex_user", "query": "What was Tesla's capex in 2024?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_income_tax_user", "query": "How much did Tesla pay in income taxes for 2024?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_total_assets_user", "query": "What were Tesla's total assets at the end of 2024?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_cash_user", "query": "How much cash did Tesla have at the end of 2024?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_equity_user", "query": "What was Tesla's shareholders' equity at year-end 2024?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2024_total_liabilities_user", "query": "What were Tesla's total liabilities at the end of 2024?", "expected_files": ["TSLA_10K_FY2024.html", "TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_revenue_user", "query": "What were Tesla's total sales in 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_net_income_user", "query": "How much profit did Tesla make in 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_operating_income_user", "query": "What was Tesla's operating profit for 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_eps_diluted_user", "query": "What did Tesla earn per share in 2025, diluted?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_rnd_user", "query": "How much did Tesla spend on R&D in 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_op_cash_flow_user", "query": "How much cash did Tesla's operations bring in during 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_capex_user", "query": "What was Tesla's capex in 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_income_tax_user", "query": "How much did Tesla pay in income taxes for 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_total_assets_user", "query": "What were Tesla's total assets at the end of 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_cash_user", "query": "How much cash did Tesla have at the end of 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_equity_user", "query": "What was Tesla's shareholders' equity at year-end 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "TSLA_2025_total_liabilities_user", "query": "What were Tesla's total liabilities at the end of 2025?", "expected_files": ["TSLA_10K_FY2025.html"], "filters": {"ticker": "TSLA"}}
+{"id": "KO_2023_revenue_user", "query": "What were Coke's total sales in 2023?", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2023_net_income_user", "query": "How much profit did Coke make in 2023?", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2023_operating_income_user", "query": "What was Coke's operating profit for 2023?", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2023_eps_diluted_user", "query": "What did Coke earn per share in 2023, diluted?", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2023_op_cash_flow_user", "query": "How much cash did Coke's operations bring in during 2023?", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2023_capex_user", "query": "What was Coke's capex in 2023?", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2023_income_tax_user", "query": "How much did Coke pay in income taxes for 2023?", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2023_total_assets_user", "query": "What were Coke's total assets at the end of 2023?", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2023_cash_user", "query": "How much cash did Coke have at the end of 2023?", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2023_equity_user", "query": "What was Coke's shareholders' equity at year-end 2023?", "expected_files": ["KO_10K_FY2023.html", "KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2024_revenue_user", "query": "What were Coke's total sales in 2024?", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2024_net_income_user", "query": "How much profit did Coke make in 2024?", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2024_operating_income_user", "query": "What was Coke's operating profit for 2024?", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2024_eps_diluted_user", "query": "What did Coke earn per share in 2024, diluted?", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2024_op_cash_flow_user", "query": "How much cash did Coke's operations bring in during 2024?", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2024_capex_user", "query": "What was Coke's capex in 2024?", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2024_income_tax_user", "query": "How much did Coke pay in income taxes for 2024?", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2024_total_assets_user", "query": "What were Coke's total assets at the end of 2024?", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2024_cash_user", "query": "How much cash did Coke have at the end of 2024?", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2024_equity_user", "query": "What was Coke's shareholders' equity at year-end 2024?", "expected_files": ["KO_10K_FY2024.html", "KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2025_revenue_user", "query": "What were Coke's total sales in 2025?", "expected_files": ["KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2025_net_income_user", "query": "How much profit did Coke make in 2025?", "expected_files": ["KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2025_operating_income_user", "query": "What was Coke's operating profit for 2025?", "expected_files": ["KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2025_eps_diluted_user", "query": "What did Coke earn per share in 2025, diluted?", "expected_files": ["KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2025_op_cash_flow_user", "query": "How much cash did Coke's operations bring in during 2025?", "expected_files": ["KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2025_capex_user", "query": "What was Coke's capex in 2025?", "expected_files": ["KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2025_income_tax_user", "query": "How much did Coke pay in income taxes for 2025?", "expected_files": ["KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2025_total_assets_user", "query": "What were Coke's total assets at the end of 2025?", "expected_files": ["KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2025_cash_user", "query": "How much cash did Coke have at the end of 2025?", "expected_files": ["KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "KO_2025_equity_user", "query": "What was Coke's shareholders' equity at year-end 2025?", "expected_files": ["KO_10K_FY2025.html"], "filters": {"ticker": "KO"}}
+{"id": "PEP_2023_revenue_user", "query": "What were Pepsi's total sales in 2023?", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2023_net_income_user", "query": "How much profit did Pepsi make in 2023?", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2023_operating_income_user", "query": "What was Pepsi's operating profit for 2023?", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2023_eps_diluted_user", "query": "What did Pepsi earn per share in 2023, diluted?", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2023_op_cash_flow_user", "query": "How much cash did Pepsi's operations bring in during 2023?", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2023_income_tax_user", "query": "How much did Pepsi pay in income taxes for 2023?", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2023_total_assets_user", "query": "What were Pepsi's total assets at the end of 2023?", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2023_cash_user", "query": "How much cash did Pepsi have at the end of 2023?", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2023_equity_user", "query": "What was Pepsi's shareholders' equity at year-end 2023?", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2023_total_liabilities_user", "query": "What were Pepsi's total liabilities at the end of 2023?", "expected_files": ["PEP_10K_FY2023.html", "PEP_10K_FY2024.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2024_revenue_user", "query": "What were Pepsi's total sales in 2024?", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2024_net_income_user", "query": "How much profit did Pepsi make in 2024?", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2024_operating_income_user", "query": "What was Pepsi's operating profit for 2024?", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2024_eps_diluted_user", "query": "What did Pepsi earn per share in 2024, diluted?", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2024_op_cash_flow_user", "query": "How much cash did Pepsi's operations bring in during 2024?", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2024_income_tax_user", "query": "How much did Pepsi pay in income taxes for 2024?", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2024_total_assets_user", "query": "What were Pepsi's total assets at the end of 2024?", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2024_cash_user", "query": "How much cash did Pepsi have at the end of 2024?", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2024_equity_user", "query": "What was Pepsi's shareholders' equity at year-end 2024?", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2024_total_liabilities_user", "query": "What were Pepsi's total liabilities at the end of 2024?", "expected_files": ["PEP_10K_FY2024.html", "PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2025_revenue_user", "query": "What were Pepsi's total sales in 2025?", "expected_files": ["PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2025_net_income_user", "query": "How much profit did Pepsi make in 2025?", "expected_files": ["PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2025_operating_income_user", "query": "What was Pepsi's operating profit for 2025?", "expected_files": ["PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2025_eps_diluted_user", "query": "What did Pepsi earn per share in 2025, diluted?", "expected_files": ["PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2025_op_cash_flow_user", "query": "How much cash did Pepsi's operations bring in during 2025?", "expected_files": ["PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2025_income_tax_user", "query": "How much did Pepsi pay in income taxes for 2025?", "expected_files": ["PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2025_total_assets_user", "query": "What were Pepsi's total assets at the end of 2025?", "expected_files": ["PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2025_cash_user", "query": "How much cash did Pepsi have at the end of 2025?", "expected_files": ["PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2025_equity_user", "query": "What was Pepsi's shareholders' equity at year-end 2025?", "expected_files": ["PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "PEP_2025_total_liabilities_user", "query": "What were Pepsi's total liabilities at the end of 2025?", "expected_files": ["PEP_10K_FY2025.html"], "filters": {"ticker": "PEP"}}
+{"id": "JNJ_2023_revenue_user", "query": "What were J&J's total sales in 2023?", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2023_net_income_user", "query": "How much profit did J&J make in 2023?", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2023_eps_diluted_user", "query": "What did J&J earn per share in 2023, diluted?", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2023_op_cash_flow_user", "query": "How much cash did J&J's operations bring in during 2023?", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2023_capex_user", "query": "What was J&J's capex in 2023?", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2023_income_tax_user", "query": "How much did J&J pay in income taxes for 2023?", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2023_total_assets_user", "query": "What were J&J's total assets at the end of 2023?", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2023_cash_user", "query": "How much cash did J&J have at the end of 2023?", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2023_total_liabilities_user", "query": "What were J&J's total liabilities at the end of 2023?", "expected_files": ["JNJ_10K_FY2023.html", "JNJ_10K_FY2024.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2024_revenue_user", "query": "What were J&J's total sales in 2024?", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2024_net_income_user", "query": "How much profit did J&J make in 2024?", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2024_eps_diluted_user", "query": "What did J&J earn per share in 2024, diluted?", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2024_rnd_user", "query": "How much did J&J spend on R&D in 2024?", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2024_op_cash_flow_user", "query": "How much cash did J&J's operations bring in during 2024?", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2024_capex_user", "query": "What was J&J's capex in 2024?", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2024_income_tax_user", "query": "How much did J&J pay in income taxes for 2024?", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2024_total_assets_user", "query": "What were J&J's total assets at the end of 2024?", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2024_cash_user", "query": "How much cash did J&J have at the end of 2024?", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2024_total_liabilities_user", "query": "What were J&J's total liabilities at the end of 2024?", "expected_files": ["JNJ_10K_FY2024.html", "JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2025_revenue_user", "query": "What were J&J's total sales in 2025?", "expected_files": ["JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2025_net_income_user", "query": "How much profit did J&J make in 2025?", "expected_files": ["JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2025_eps_diluted_user", "query": "What did J&J earn per share in 2025, diluted?", "expected_files": ["JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2025_op_cash_flow_user", "query": "How much cash did J&J's operations bring in during 2025?", "expected_files": ["JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2025_capex_user", "query": "What was J&J's capex in 2025?", "expected_files": ["JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2025_income_tax_user", "query": "How much did J&J pay in income taxes for 2025?", "expected_files": ["JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2025_total_assets_user", "query": "What were J&J's total assets at the end of 2025?", "expected_files": ["JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2025_cash_user", "query": "How much cash did J&J have at the end of 2025?", "expected_files": ["JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "JNJ_2025_total_liabilities_user", "query": "What were J&J's total liabilities at the end of 2025?", "expected_files": ["JNJ_10K_FY2025.html"], "filters": {"ticker": "JNJ"}}
+{"id": "PFE_2023_revenue_user", "query": "What were Pfizer's total sales in 2023?", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2023_net_income_user", "query": "How much profit did Pfizer make in 2023?", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2023_eps_diluted_user", "query": "What did Pfizer earn per share in 2023, diluted?", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2023_op_cash_flow_user", "query": "How much cash did Pfizer's operations bring in during 2023?", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2023_capex_user", "query": "What was Pfizer's capex in 2023?", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2023_income_tax_user", "query": "How much did Pfizer pay in income taxes for 2023?", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2023_total_assets_user", "query": "What were Pfizer's total assets at the end of 2023?", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2023_cash_user", "query": "How much cash did Pfizer have at the end of 2023?", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2023_equity_user", "query": "What was Pfizer's shareholders' equity at year-end 2023?", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2023_total_liabilities_user", "query": "What were Pfizer's total liabilities at the end of 2023?", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2024_revenue_user", "query": "What were Pfizer's total sales in 2024?", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2024_net_income_user", "query": "How much profit did Pfizer make in 2024?", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2024_eps_diluted_user", "query": "What did Pfizer earn per share in 2024, diluted?", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2024_op_cash_flow_user", "query": "How much cash did Pfizer's operations bring in during 2024?", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2024_capex_user", "query": "What was Pfizer's capex in 2024?", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2024_total_assets_user", "query": "What were Pfizer's total assets at the end of 2024?", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2024_cash_user", "query": "How much cash did Pfizer have at the end of 2024?", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2024_equity_user", "query": "What was Pfizer's shareholders' equity at year-end 2024?", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2024_total_liabilities_user", "query": "What were Pfizer's total liabilities at the end of 2024?", "expected_files": ["PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2025_revenue_user", "query": "What were Pfizer's total sales in 2025?", "expected_files": ["PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2025_net_income_user", "query": "How much profit did Pfizer make in 2025?", "expected_files": ["PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2025_eps_diluted_user", "query": "What did Pfizer earn per share in 2025, diluted?", "expected_files": ["PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2025_op_cash_flow_user", "query": "How much cash did Pfizer's operations bring in during 2025?", "expected_files": ["PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2025_capex_user", "query": "What was Pfizer's capex in 2025?", "expected_files": ["PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2025_total_assets_user", "query": "What were Pfizer's total assets at the end of 2025?", "expected_files": ["PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2025_cash_user", "query": "How much cash did Pfizer have at the end of 2025?", "expected_files": ["PFE_10K_FY2023.html", "PFE_10K_FY2024.html", "PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2025_equity_user", "query": "What was Pfizer's shareholders' equity at year-end 2025?", "expected_files": ["PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "PFE_2025_total_liabilities_user", "query": "What were Pfizer's total liabilities at the end of 2025?", "expected_files": ["PFE_10K_FY2025.html"], "filters": {"ticker": "PFE"}}
+{"id": "XOM_2023_revenue_user", "query": "What were Exxon's total sales in 2023?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2023_net_income_user", "query": "How much profit did Exxon make in 2023?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2023_eps_diluted_user", "query": "What did Exxon earn per share in 2023, diluted?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2023_op_cash_flow_user", "query": "How much cash did Exxon's operations bring in during 2023?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2023_capex_user", "query": "What was Exxon's capex in 2023?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2023_income_tax_user", "query": "How much did Exxon pay in income taxes for 2023?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2023_total_assets_user", "query": "What were Exxon's total assets at the end of 2023?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2023_cash_user", "query": "How much cash did Exxon have at the end of 2023?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2023_equity_user", "query": "What was Exxon's shareholders' equity at year-end 2023?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2023_total_liabilities_user", "query": "What were Exxon's total liabilities at the end of 2023?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_revenue_user", "query": "What were Exxon's total sales in 2024?", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_net_income_user", "query": "How much profit did Exxon make in 2024?", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_eps_diluted_user", "query": "What did Exxon earn per share in 2024, diluted?", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_rnd_user", "query": "How much did Exxon spend on R&D in 2024?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_op_cash_flow_user", "query": "How much cash did Exxon's operations bring in during 2024?", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_capex_user", "query": "What was Exxon's capex in 2024?", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_income_tax_user", "query": "How much did Exxon pay in income taxes for 2024?", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_total_assets_user", "query": "What were Exxon's total assets at the end of 2024?", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_cash_user", "query": "How much cash did Exxon have at the end of 2024?", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_equity_user", "query": "What was Exxon's shareholders' equity at year-end 2024?", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2024_total_liabilities_user", "query": "What were Exxon's total liabilities at the end of 2024?", "expected_files": ["XOM_10K_FY2024.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_revenue_user", "query": "What were Exxon's total sales in 2025?", "expected_files": ["XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_net_income_user", "query": "How much profit did Exxon make in 2025?", "expected_files": ["XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_eps_diluted_user", "query": "What did Exxon earn per share in 2025, diluted?", "expected_files": ["XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_rnd_user", "query": "How much did Exxon spend on R&D in 2025?", "expected_files": ["XOM_10K_FY2023.html", "XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_op_cash_flow_user", "query": "How much cash did Exxon's operations bring in during 2025?", "expected_files": ["XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_capex_user", "query": "What was Exxon's capex in 2025?", "expected_files": ["XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_income_tax_user", "query": "How much did Exxon pay in income taxes for 2025?", "expected_files": ["XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_total_assets_user", "query": "What were Exxon's total assets at the end of 2025?", "expected_files": ["XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_cash_user", "query": "How much cash did Exxon have at the end of 2025?", "expected_files": ["XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_equity_user", "query": "What was Exxon's shareholders' equity at year-end 2025?", "expected_files": ["XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "XOM_2025_total_liabilities_user", "query": "What were Exxon's total liabilities at the end of 2025?", "expected_files": ["XOM_10K_FY2025.html"], "filters": {"ticker": "XOM"}}
+{"id": "CVX_2023_revenue_user", "query": "What were Chevron's total sales in 2023?", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2023_net_income_user", "query": "How much profit did Chevron make in 2023?", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2023_eps_diluted_user", "query": "What did Chevron earn per share in 2023, diluted?", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2023_op_cash_flow_user", "query": "How much cash did Chevron's operations bring in during 2023?", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2023_income_tax_user", "query": "How much did Chevron pay in income taxes for 2023?", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2023_total_assets_user", "query": "What were Chevron's total assets at the end of 2023?", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2023_cash_user", "query": "How much cash did Chevron have at the end of 2023?", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2023_equity_user", "query": "What was Chevron's shareholders' equity at year-end 2023?", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2023_total_liabilities_user", "query": "What were Chevron's total liabilities at the end of 2023?", "expected_files": ["CVX_10K_FY2023.html", "CVX_10K_FY2024.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2024_revenue_user", "query": "What were Chevron's total sales in 2024?", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2024_net_income_user", "query": "How much profit did Chevron make in 2024?", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2024_eps_diluted_user", "query": "What did Chevron earn per share in 2024, diluted?", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2024_op_cash_flow_user", "query": "How much cash did Chevron's operations bring in during 2024?", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2024_income_tax_user", "query": "How much did Chevron pay in income taxes for 2024?", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2024_total_assets_user", "query": "What were Chevron's total assets at the end of 2024?", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2024_equity_user", "query": "What was Chevron's shareholders' equity at year-end 2024?", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2024_total_liabilities_user", "query": "What were Chevron's total liabilities at the end of 2024?", "expected_files": ["CVX_10K_FY2024.html", "CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2025_revenue_user", "query": "What were Chevron's total sales in 2025?", "expected_files": ["CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2025_net_income_user", "query": "How much profit did Chevron make in 2025?", "expected_files": ["CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2025_eps_diluted_user", "query": "What did Chevron earn per share in 2025, diluted?", "expected_files": ["CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2025_op_cash_flow_user", "query": "How much cash did Chevron's operations bring in during 2025?", "expected_files": ["CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2025_income_tax_user", "query": "How much did Chevron pay in income taxes for 2025?", "expected_files": ["CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2025_total_assets_user", "query": "What were Chevron's total assets at the end of 2025?", "expected_files": ["CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2025_equity_user", "query": "What was Chevron's shareholders' equity at year-end 2025?", "expected_files": ["CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CVX_2025_total_liabilities_user", "query": "What were Chevron's total liabilities at the end of 2025?", "expected_files": ["CVX_10K_FY2025.html"], "filters": {"ticker": "CVX"}}
+{"id": "CAT_2023_revenue_user", "query": "What were Caterpillar's total sales in 2023?", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2023_operating_income_user", "query": "What was Caterpillar's operating profit for 2023?", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2023_eps_diluted_user", "query": "What did Caterpillar earn per share in 2023, diluted?", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2023_rnd_user", "query": "How much did Caterpillar spend on R&D in 2023?", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2023_op_cash_flow_user", "query": "How much cash did Caterpillar's operations bring in during 2023?", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2023_capex_user", "query": "What was Caterpillar's capex in 2023?", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2023_income_tax_user", "query": "How much did Caterpillar pay in income taxes for 2023?", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2023_total_assets_user", "query": "What were Caterpillar's total assets at the end of 2023?", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2023_cash_user", "query": "How much cash did Caterpillar have at the end of 2023?", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2023_total_liabilities_user", "query": "What were Caterpillar's total liabilities at the end of 2023?", "expected_files": ["CAT_10K_FY2023.html", "CAT_10K_FY2024.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2024_revenue_user", "query": "What were Caterpillar's total sales in 2024?", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2024_operating_income_user", "query": "What was Caterpillar's operating profit for 2024?", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2024_eps_diluted_user", "query": "What did Caterpillar earn per share in 2024, diluted?", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2024_rnd_user", "query": "How much did Caterpillar spend on R&D in 2024?", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2024_op_cash_flow_user", "query": "How much cash did Caterpillar's operations bring in during 2024?", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2024_capex_user", "query": "What was Caterpillar's capex in 2024?", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2024_income_tax_user", "query": "How much did Caterpillar pay in income taxes for 2024?", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2024_total_assets_user", "query": "What were Caterpillar's total assets at the end of 2024?", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2024_cash_user", "query": "How much cash did Caterpillar have at the end of 2024?", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2024_total_liabilities_user", "query": "What were Caterpillar's total liabilities at the end of 2024?", "expected_files": ["CAT_10K_FY2024.html", "CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2025_revenue_user", "query": "What were Caterpillar's total sales in 2025?", "expected_files": ["CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2025_operating_income_user", "query": "What was Caterpillar's operating profit for 2025?", "expected_files": ["CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2025_eps_diluted_user", "query": "What did Caterpillar earn per share in 2025, diluted?", "expected_files": ["CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2025_rnd_user", "query": "How much did Caterpillar spend on R&D in 2025?", "expected_files": ["CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2025_op_cash_flow_user", "query": "How much cash did Caterpillar's operations bring in during 2025?", "expected_files": ["CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2025_capex_user", "query": "What was Caterpillar's capex in 2025?", "expected_files": ["CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2025_income_tax_user", "query": "How much did Caterpillar pay in income taxes for 2025?", "expected_files": ["CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2025_total_assets_user", "query": "What were Caterpillar's total assets at the end of 2025?", "expected_files": ["CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2025_cash_user", "query": "How much cash did Caterpillar have at the end of 2025?", "expected_files": ["CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "CAT_2025_total_liabilities_user", "query": "What were Caterpillar's total liabilities at the end of 2025?", "expected_files": ["CAT_10K_FY2025.html"], "filters": {"ticker": "CAT"}}
+{"id": "UNP_2023_revenue_user", "query": "What were Union Pacific's total sales in 2023?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2023_net_income_user", "query": "How much profit did Union Pacific make in 2023?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2023_operating_income_user", "query": "What was Union Pacific's operating profit for 2023?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2023_eps_diluted_user", "query": "What did Union Pacific earn per share in 2023, diluted?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2023_op_cash_flow_user", "query": "How much cash did Union Pacific's operations bring in during 2023?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2023_capex_user", "query": "What was Union Pacific's capex in 2023?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2023_income_tax_user", "query": "How much did Union Pacific pay in income taxes for 2023?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2023_total_assets_user", "query": "What were Union Pacific's total assets at the end of 2023?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2023_cash_user", "query": "How much cash did Union Pacific have at the end of 2023?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2023_equity_user", "query": "What was Union Pacific's shareholders' equity at year-end 2023?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2023_total_liabilities_user", "query": "What were Union Pacific's total liabilities at the end of 2023?", "expected_files": ["UNP_10K_FY2023.html", "UNP_10K_FY2024.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_revenue_user", "query": "What were Union Pacific's total sales in 2024?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_net_income_user", "query": "How much profit did Union Pacific make in 2024?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_operating_income_user", "query": "What was Union Pacific's operating profit for 2024?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_eps_diluted_user", "query": "What did Union Pacific earn per share in 2024, diluted?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_op_cash_flow_user", "query": "How much cash did Union Pacific's operations bring in during 2024?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_capex_user", "query": "What was Union Pacific's capex in 2024?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_income_tax_user", "query": "How much did Union Pacific pay in income taxes for 2024?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_total_assets_user", "query": "What were Union Pacific's total assets at the end of 2024?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_cash_user", "query": "How much cash did Union Pacific have at the end of 2024?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_equity_user", "query": "What was Union Pacific's shareholders' equity at year-end 2024?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2024_total_liabilities_user", "query": "What were Union Pacific's total liabilities at the end of 2024?", "expected_files": ["UNP_10K_FY2024.html", "UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_revenue_user", "query": "What were Union Pacific's total sales in 2025?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_net_income_user", "query": "How much profit did Union Pacific make in 2025?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_operating_income_user", "query": "What was Union Pacific's operating profit for 2025?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_eps_diluted_user", "query": "What did Union Pacific earn per share in 2025, diluted?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_op_cash_flow_user", "query": "How much cash did Union Pacific's operations bring in during 2025?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_capex_user", "query": "What was Union Pacific's capex in 2025?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_income_tax_user", "query": "How much did Union Pacific pay in income taxes for 2025?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_total_assets_user", "query": "What were Union Pacific's total assets at the end of 2025?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_cash_user", "query": "How much cash did Union Pacific have at the end of 2025?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_equity_user", "query": "What was Union Pacific's shareholders' equity at year-end 2025?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "UNP_2025_total_liabilities_user", "query": "What were Union Pacific's total liabilities at the end of 2025?", "expected_files": ["UNP_10K_FY2025.html"], "filters": {"ticker": "UNP"}}
+{"id": "MCD_2023_revenue_user", "query": "What were McDonald's's total sales in 2023?", "expected_files": ["MCD_10K_FY2023.html", "MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2023_net_income_user", "query": "How much profit did McDonald's make in 2023?", "expected_files": ["MCD_10K_FY2023.html", "MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2023_operating_income_user", "query": "What was McDonald's's operating profit for 2023?", "expected_files": ["MCD_10K_FY2023.html", "MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2023_eps_diluted_user", "query": "What did McDonald's earn per share in 2023, diluted?", "expected_files": ["MCD_10K_FY2023.html", "MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2023_op_cash_flow_user", "query": "How much cash did McDonald's's operations bring in during 2023?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2023_capex_user", "query": "What was McDonald's's capex in 2023?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2023_income_tax_user", "query": "How much did McDonald's pay in income taxes for 2023?", "expected_files": ["MCD_10K_FY2023.html", "MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2023_total_assets_user", "query": "What were McDonald's's total assets at the end of 2023?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2023_cash_user", "query": "How much cash did McDonald's have at the end of 2023?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2023_equity_user", "query": "What was McDonald's's shareholders' equity at year-end 2023?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2024_revenue_user", "query": "What were McDonald's's total sales in 2024?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2024_net_income_user", "query": "How much profit did McDonald's make in 2024?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2024_operating_income_user", "query": "What was McDonald's's operating profit for 2024?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2024_eps_diluted_user", "query": "What did McDonald's earn per share in 2024, diluted?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2024_op_cash_flow_user", "query": "How much cash did McDonald's's operations bring in during 2024?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2024_capex_user", "query": "What was McDonald's's capex in 2024?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2024_income_tax_user", "query": "How much did McDonald's pay in income taxes for 2024?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2024_total_assets_user", "query": "What were McDonald's's total assets at the end of 2024?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2024_cash_user", "query": "How much cash did McDonald's have at the end of 2024?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2024_equity_user", "query": "What was McDonald's's shareholders' equity at year-end 2024?", "expected_files": ["MCD_10K_FY2024.html", "MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2025_revenue_user", "query": "What were McDonald's's total sales in 2025?", "expected_files": ["MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2025_net_income_user", "query": "How much profit did McDonald's make in 2025?", "expected_files": ["MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2025_operating_income_user", "query": "What was McDonald's's operating profit for 2025?", "expected_files": ["MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2025_eps_diluted_user", "query": "What did McDonald's earn per share in 2025, diluted?", "expected_files": ["MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2025_op_cash_flow_user", "query": "How much cash did McDonald's's operations bring in during 2025?", "expected_files": ["MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2025_capex_user", "query": "What was McDonald's's capex in 2025?", "expected_files": ["MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2025_income_tax_user", "query": "How much did McDonald's pay in income taxes for 2025?", "expected_files": ["MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2025_total_assets_user", "query": "What were McDonald's's total assets at the end of 2025?", "expected_files": ["MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "MCD_2025_equity_user", "query": "What was McDonald's's shareholders' equity at year-end 2025?", "expected_files": ["MCD_10K_FY2025.html"], "filters": {"ticker": "MCD"}}
+{"id": "LMT_2023_revenue_user", "query": "What were Lockheed's total sales in 2023?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2023_net_income_user", "query": "How much profit did Lockheed make in 2023?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2023_operating_income_user", "query": "What was Lockheed's operating profit for 2023?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2023_eps_diluted_user", "query": "What did Lockheed earn per share in 2023, diluted?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2023_rnd_user", "query": "How much did Lockheed spend on R&D in 2023?", "expected_files": ["LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2023_op_cash_flow_user", "query": "How much cash did Lockheed's operations bring in during 2023?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2023_income_tax_user", "query": "How much did Lockheed pay in income taxes for 2023?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2023_total_assets_user", "query": "What were Lockheed's total assets at the end of 2023?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2023_cash_user", "query": "How much cash did Lockheed have at the end of 2023?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2023_equity_user", "query": "What was Lockheed's shareholders' equity at year-end 2023?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2023_total_liabilities_user", "query": "What were Lockheed's total liabilities at the end of 2023?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2024.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2024_revenue_user", "query": "What were Lockheed's total sales in 2024?", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2024_net_income_user", "query": "How much profit did Lockheed make in 2024?", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2024_operating_income_user", "query": "What was Lockheed's operating profit for 2024?", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2024_eps_diluted_user", "query": "What did Lockheed earn per share in 2024, diluted?", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2024_op_cash_flow_user", "query": "How much cash did Lockheed's operations bring in during 2024?", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2024_total_assets_user", "query": "What were Lockheed's total assets at the end of 2024?", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2024_cash_user", "query": "How much cash did Lockheed have at the end of 2024?", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2024_equity_user", "query": "What was Lockheed's shareholders' equity at year-end 2024?", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2024_total_liabilities_user", "query": "What were Lockheed's total liabilities at the end of 2024?", "expected_files": ["LMT_10K_FY2024.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2025_revenue_user", "query": "What were Lockheed's total sales in 2025?", "expected_files": ["LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2025_net_income_user", "query": "How much profit did Lockheed make in 2025?", "expected_files": ["LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2025_operating_income_user", "query": "What was Lockheed's operating profit for 2025?", "expected_files": ["LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2025_eps_diluted_user", "query": "What did Lockheed earn per share in 2025, diluted?", "expected_files": ["LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2025_rnd_user", "query": "How much did Lockheed spend on R&D in 2025?", "expected_files": ["LMT_10K_FY2023.html", "LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2025_op_cash_flow_user", "query": "How much cash did Lockheed's operations bring in during 2025?", "expected_files": ["LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2025_total_assets_user", "query": "What were Lockheed's total assets at the end of 2025?", "expected_files": ["LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2025_cash_user", "query": "How much cash did Lockheed have at the end of 2025?", "expected_files": ["LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2025_equity_user", "query": "What was Lockheed's shareholders' equity at year-end 2025?", "expected_files": ["LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "LMT_2025_total_liabilities_user", "query": "What were Lockheed's total liabilities at the end of 2025?", "expected_files": ["LMT_10K_FY2025.html"], "filters": {"ticker": "LMT"}}
+{"id": "ABBV_2023_revenue_user", "query": "What were AbbVie's total sales in 2023?", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2023_net_income_user", "query": "How much profit did AbbVie make in 2023?", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2023_operating_income_user", "query": "What was AbbVie's operating profit for 2023?", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2023_eps_diluted_user", "query": "What did AbbVie earn per share in 2023, diluted?", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2023_op_cash_flow_user", "query": "How much cash did AbbVie's operations bring in during 2023?", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2023_income_tax_user", "query": "How much did AbbVie pay in income taxes for 2023?", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2023_total_assets_user", "query": "What were AbbVie's total assets at the end of 2023?", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2023_cash_user", "query": "How much cash did AbbVie have at the end of 2023?", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2023_equity_user", "query": "What was AbbVie's shareholders' equity at year-end 2023?", "expected_files": ["ABBV_10K_FY2023.html", "ABBV_10K_FY2024.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2024_revenue_user", "query": "What were AbbVie's total sales in 2024?", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2024_net_income_user", "query": "How much profit did AbbVie make in 2024?", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2024_operating_income_user", "query": "What was AbbVie's operating profit for 2024?", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2024_eps_diluted_user", "query": "What did AbbVie earn per share in 2024, diluted?", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2024_op_cash_flow_user", "query": "How much cash did AbbVie's operations bring in during 2024?", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2024_total_assets_user", "query": "What were AbbVie's total assets at the end of 2024?", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2024_cash_user", "query": "How much cash did AbbVie have at the end of 2024?", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2024_equity_user", "query": "What was AbbVie's shareholders' equity at year-end 2024?", "expected_files": ["ABBV_10K_FY2024.html", "ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2025_revenue_user", "query": "What were AbbVie's total sales in 2025?", "expected_files": ["ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2025_net_income_user", "query": "How much profit did AbbVie make in 2025?", "expected_files": ["ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2025_operating_income_user", "query": "What was AbbVie's operating profit for 2025?", "expected_files": ["ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2025_eps_diluted_user", "query": "What did AbbVie earn per share in 2025, diluted?", "expected_files": ["ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2025_op_cash_flow_user", "query": "How much cash did AbbVie's operations bring in during 2025?", "expected_files": ["ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2025_capex_user", "query": "What was AbbVie's capex in 2025?", "expected_files": ["ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2025_income_tax_user", "query": "How much did AbbVie pay in income taxes for 2025?", "expected_files": ["ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2025_total_assets_user", "query": "What were AbbVie's total assets at the end of 2025?", "expected_files": ["ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2025_cash_user", "query": "How much cash did AbbVie have at the end of 2025?", "expected_files": ["ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
+{"id": "ABBV_2025_equity_user", "query": "What was AbbVie's shareholders' equity at year-end 2025?", "expected_files": ["ABBV_10K_FY2025.html"], "filters": {"ticker": "ABBV"}}
