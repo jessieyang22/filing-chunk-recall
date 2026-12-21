@@ -27,7 +27,7 @@ Headline config is 512-word chunks with the ticker filter on, which is the setup
 - File recall@3 is 100.0% for user wording. Each company only has three filings, so once the filter is on, file-level recall@3 can't tell configs apart.
 - The chunk holding the answer is in the top 3 for 20.3% of user-worded questions and 48.6% of filing-worded ones. At top 10 it's 34.1% and 74.0%.
 - Without the filter, the right filing is first for 63.7% of user-worded questions. The ticker filter lifts that to 79.9%.
-- Bigger chunks help BM25 on numbers, since a whole statement table lands in one chunk. Full sweep in `results/summary.md`.
+- Bigger chunks help BM25 on numbers, since a full statement table lands in one chunk. Full sweep in `results/summary.md`.
 
 The gap between user and filing wording is biggest where people and filings use different words. Operating cash flow ("cash from operations" vs "Net Cash Provided by Operating Activities") goes from 66.7% to 2.2% at chunk hit@3. Cash goes from 57.1% to 7.1%. Diluted EPS holds up at 80.0% because "per share" and "diluted" are the words the filing uses too.
 
